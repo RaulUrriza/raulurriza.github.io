@@ -54,12 +54,15 @@
   width: 110px;
   height: 72px;
   display: flex;
-  align-items: center;
+  align-items: flex-start;   /* logo's top edge sits at the top of its box */
   justify-content: center;
+  /* Push the box down so the logo's top edge lines up with the cap height
+     of .xp__role (half-leading + ascender gap at line-height 1.4). */
+  margin-top: 0.32em;
 }
 .xp__logo img { max-width: 100%; max-height: 100%; object-fit: contain; margin: 0; }
 .xp__body { flex: 1; min-width: 0; }
-.xp__role { font-weight: bold; margin: 0; }
+.xp__role { font-weight: bold; margin: 0; line-height: 1.4; }
 .xp__org { margin: 0.1em 0; }
 .xp__date { font-size: 0.85em; opacity: 0.75; margin: 0 0 0.4em; }
 .xp__desc { font-size: 0.92em; margin: 0; }
