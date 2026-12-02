@@ -86,7 +86,7 @@ Leadership &amp; Outreach
   <div class="xp">
     <div class="xp__logo"><img src="{{ base_path }}/images/logos/unizar.png" alt="University of Zaragoza logo"></div>
     <div class="xp__body">
-      <p class="xp__role">Student Representative</p>
+      <p class="xp__role">Student Representative & Quality Assurance Committee</p>
       <p class="xp__org">Faculty of Sciences, University of Zaragoza, Zaragoza, Spain</p>
       <p class="xp__date">2017 – 2021</p>
       <p class="xp__desc">Class representative for the B.Sc. in Optics and Optometry (2017, 2018 and 2019 academic years). Student member of the degree's Quality Assurance Committee (Comisión de Garantía de la Calidad), appointed in <a href="https://ciencias.unizar.es/sites/ciencias/files/users/fmlou/pdf/acuerdosjuntafacultad/2019_19_renov_estudiantes_cgct_cect.pdf" target="_blank" rel="noopener">2019</a> and renewed in <a href="https://ciencias.unizar.es/sites/ciencias/files/users/fmlou/pdf/acuerdosjuntafacultad/2020_21_sustit_miembros_org_colegiados_report.pdf" target="_blank" rel="noopener">2020</a>.</p>
