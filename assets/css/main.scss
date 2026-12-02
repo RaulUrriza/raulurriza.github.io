@@ -60,6 +60,9 @@
      of .xp__role (half-leading + ascender gap at line-height 1.4). */
   margin-top: 0.32em;
 }
+/* Wide, short wordmarks (Optica, Afflelou) look odd pinned to the title,
+   so keep them vertically centred in the logo box as before. */
+.xp__logo--center { align-items: center; margin-top: 0; }
 .xp__logo img { max-width: 100%; max-height: 100%; object-fit: contain; margin: 0; }
 .xp__body { flex: 1; min-width: 0; }
 .xp__role { font-weight: bold; margin: 0; line-height: 1.4; }

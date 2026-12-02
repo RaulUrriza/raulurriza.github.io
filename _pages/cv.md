@@ -58,7 +58,7 @@ Work experience
   </div>
 
   <div class="xp">
-    <div class="xp__logo"><img src="{{ base_path }}/images/logos/afflelou.png" alt="Alain Afflelou logo"></div>
+    <div class="xp__logo xp__logo--center"><img src="{{ base_path }}/images/logos/afflelou.png" alt="Alain Afflelou logo"></div>
     <div class="xp__body">
       <p class="xp__role">Optician and Optometrist</p>
       <p class="xp__org">AFFLELOU Grupo, Zaragoza, Spain</p>
@@ -74,7 +74,7 @@ Leadership &amp; Outreach
 <div class="xp-list" markdown="0">
 
   <div class="xp">
-    <div class="xp__logo"><img src="{{ base_path }}/images/logos/optica.png" alt="Optica logo"></div>
+    <div class="xp__logo xp__logo--center"><img src="{{ base_path }}/images/logos/optica.png" alt="Optica logo"></div>
     <div class="xp__body">
       <p class="xp__role">Vice President</p>
       <p class="xp__org">Optica Student Chapter, Nicolaus Copernicus University, Toruń, Poland</p>
