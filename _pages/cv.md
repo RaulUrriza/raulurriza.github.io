@@ -31,7 +31,7 @@ Education
     <div class="xp__body">
       <p class="xp__role">M.Sc. in Biomedical Engineering</p>
       <p class="xp__org">University of Zaragoza, Zaragoza, Spain</p>
-      <p class="xp__date">2022 – 2024</p>
+      <p class="xp__date">2021 – 2024</p>
     </div>
   </div>
 
@@ -40,7 +40,7 @@ Education
     <div class="xp__body">
       <p class="xp__role">B.Sc. in Optics and Optometry</p>
       <p class="xp__org">University of Zaragoza, Zaragoza, Spain</p>
-      <p class="xp__date">2021</p>
+      <p class="xp__date">2017 – 2021</p>
     </div>
   </div>
 
