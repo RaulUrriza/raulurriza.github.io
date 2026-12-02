@@ -121,7 +121,7 @@ Talks
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
   {% if talks_desc.size > 3 %}
-  <p class="cv-more"><a href="{{ base_path }}/conferences/">See all {{ talks_desc.size }} conferences &rarr;</a></p>
+  <p class="cv-more"><a href="{{ base_path }}/conferences/">See all conferences &rarr;</a></p>
   {% endif %}
   
 Teaching
