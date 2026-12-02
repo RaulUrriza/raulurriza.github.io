@@ -69,6 +69,22 @@ Work experience
 
 </div>
 
+Leadership &amp; Outreach
+======
+<div class="xp-list" markdown="0">
+
+  <div class="xp">
+    <div class="xp__logo"><img src="{{ base_path }}/images/logos/optica.png" alt="Optica logo"></div>
+    <div class="xp__body">
+      <p class="xp__role">Vice President</p>
+      <p class="xp__org">Optica Student Chapter, Nicolaus Copernicus University, Toruń, Poland</p>
+      <p class="xp__date">December 2026 – Present</p>
+      <p class="xp__desc">Organizing talks and hands-on experiments for students.</p>
+    </div>
+  </div>
+
+</div>
+
 Skills
 ======
 * Optical Design
