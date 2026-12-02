@@ -116,9 +116,13 @@ Publications
   
 Talks
 ======
-  <ul>{% for post in site.talks reversed %}
+  {% assign talks_desc = site.talks | reverse %}
+  <ul>{% for post in talks_desc limit: 3 %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
+  {% if talks_desc.size > 3 %}
+  <p class="cv-more"><a href="{{ base_path }}/conferences/">See all {{ talks_desc.size }} conferences &rarr;</a></p>
+  {% endif %}
   
 Teaching
 ======
