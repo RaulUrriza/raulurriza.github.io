@@ -811,33 +811,3 @@ a.btn--primary {
   }
 }
 
-/* ================================================================
-   ANIMATED LOGOTYPE — home page, above "About me"
-   Markup + script: _includes/logo-anim.html (shared with the 404).
-   aspect-ratio reserves the box before the SVG renders: no layout shift.
-   ================================================================ */
-.home-logo {
-  max-width: 540px;
-  margin: 0 auto 2em;
-}
-
-.home-logo .logo-anim {
-  --ink: var(--c-text);     /* follows light / dark theme */
-  --paper: var(--c-bg);     /* the eye takes the page background */
-  width: 100%;
-  aspect-ratio: 2.7 / 1;
-}
-
-.home-logo .logo-anim svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-  cursor: pointer;
-}
-
-.home-logo .logo-anim .ink   { fill: var(--ink); }
-.home-logo .logo-anim .paper { fill: var(--paper); }
-
-@media (prefers-reduced-motion: reduce) {
-  .home-logo .logo-anim svg { cursor: default; }
-}

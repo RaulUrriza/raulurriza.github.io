@@ -7,10 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-<div class="home-logo" markdown="0">
-{% include logo-anim.html play="visible" %}
-</div>
-
 # About me
 
 I am Raúl Urriza Arpal, a PhD candidate in Biophysics at the [Nicolaus Copernicus University](https://www.ifiz.umk.pl/en/) in Toruń, Poland, where I am expected to complete my doctorate in 2027. My research lies at the intersection of optical engineering, biomedical imaging, and artificial intelligence, with a strong focus on developing novel diagnostic tools for eye health.
