@@ -15,9 +15,36 @@ With a solid foundation in Physics, Biomedical Engineering and Optometry, I have
 
 Education
 ======
-* Ph.D in Physics, Nicolaus Copernicus University, 2027 (expected)
-* M.Sc. in Biomedical Engineering, University of Zaragoza, 2024
-* B.S. in Optics and Optometry, University of Zaragoza, 2021
+<div class="xp-list" markdown="0">
+
+  <div class="xp">
+    <div class="xp__logo"><img src="{{ base_path }}/images/logos/ncu.png" alt="Nicolaus Copernicus University logo"></div>
+    <div class="xp__body">
+      <p class="xp__role">Ph.D. in Physics</p>
+      <p class="xp__org">Nicolaus Copernicus University, Toruń, Poland</p>
+      <p class="xp__date">2024 – 2027 (expected)</p>
+    </div>
+  </div>
+
+  <div class="xp">
+    <div class="xp__logo"><img src="{{ base_path }}/images/logos/unizar.png" alt="University of Zaragoza logo"></div>
+    <div class="xp__body">
+      <p class="xp__role">M.Sc. in Biomedical Engineering</p>
+      <p class="xp__org">University of Zaragoza, Zaragoza, Spain</p>
+      <p class="xp__date">2022 – 2024</p>
+    </div>
+  </div>
+
+  <div class="xp">
+    <div class="xp__logo"><img src="{{ base_path }}/images/logos/unizar.png" alt="University of Zaragoza logo"></div>
+    <div class="xp__body">
+      <p class="xp__role">B.Sc. in Optics and Optometry</p>
+      <p class="xp__org">University of Zaragoza, Zaragoza, Spain</p>
+      <p class="xp__date">2021</p>
+    </div>
+  </div>
+
+</div>
 
 Work experience
 ======
