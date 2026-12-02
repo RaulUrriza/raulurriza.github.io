@@ -15,7 +15,7 @@ With a solid foundation in Physics, Biomedical Engineering and Optometry, I have
 
 Education
 ======
-* Ph.D in Biophysics, Nicolaus Copernicus University, 2027 (expected)
+* Ph.D in Physics, Nicolaus Copernicus University, 2027 (expected)
 * M.Sc. in Biomedical Engineering, University of Zaragoza, 2024
 * B.S. in Optics and Optometry, University of Zaragoza, 2021
 
@@ -80,6 +80,16 @@ Leadership &amp; Outreach
       <p class="xp__org">Optica Student Chapter, Nicolaus Copernicus University, Toruń, Poland</p>
       <p class="xp__date">December 2026 – Present</p>
       <p class="xp__desc">Organizing talks and hands-on experiments for students.</p>
+    </div>
+  </div>
+
+  <div class="xp">
+    <div class="xp__logo"><img src="{{ base_path }}/images/logos/unizar.png" alt="University of Zaragoza logo"></div>
+    <div class="xp__body">
+      <p class="xp__role">Student Representative</p>
+      <p class="xp__org">Faculty of Sciences, University of Zaragoza, Zaragoza, Spain</p>
+      <p class="xp__date">2017 – 2021</p>
+      <p class="xp__desc">Class representative for the B.Sc. in Optics and Optometry (2017, 2018 and 2019 academic years). Student member of the degree's Quality Assurance Committee (Comisión de Garantía de la Calidad), appointed in <a href="https://ciencias.unizar.es/sites/ciencias/files/users/fmlou/pdf/acuerdosjuntafacultad/2019_19_renov_estudiantes_cgct_cect.pdf" target="_blank" rel="noopener">2019</a> and renewed in <a href="https://ciencias.unizar.es/sites/ciencias/files/users/fmlou/pdf/acuerdosjuntafacultad/2020_21_sustit_miembros_org_colegiados_report.pdf" target="_blank" rel="noopener">2020</a>.</p>
     </div>
   </div>
 
