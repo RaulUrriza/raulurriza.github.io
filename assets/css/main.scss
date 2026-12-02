@@ -66,6 +66,8 @@
 /* Wide, short wordmarks (Optica, Afflelou) look odd pinned to the title,
    so keep them vertically centred in the logo box as before. */
 .xp__logo--center { align-items: center; margin-top: 0; }
+/* Logos that read too large at full box width (EINA) */
+.xp__logo.xp__logo--small img { max-width: 78%; }
 .xp__logo img { max-width: 100%; max-height: 100%; object-fit: contain; margin: 0; }
 .xp__body { flex: 1; min-width: 0; }
 .xp__role { font-weight: bold; margin: 0; line-height: 1.4; }

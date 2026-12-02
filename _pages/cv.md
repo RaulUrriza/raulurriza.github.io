@@ -27,7 +27,7 @@ Education
   </div>
 
   <div class="xp">
-    <div class="xp__logo"><img src="{{ base_path }}/images/logos/eina.png" alt="EINA, School of Engineering and Architecture, University of Zaragoza logo"></div>
+    <div class="xp__logo xp__logo--small"><img src="{{ base_path }}/images/logos/eina.png" alt="EINA, School of Engineering and Architecture, University of Zaragoza logo"></div>
     <div class="xp__body">
       <p class="xp__role">M.Sc. in Biomedical Engineering</p>
       <p class="xp__org">University of Zaragoza, Zaragoza, Spain</p>
