@@ -110,9 +110,13 @@ Skills
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
+  {% assign pubs_desc = site.publications | reverse %}
+  <ul>{% for post in pubs_desc limit: 3 %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
+  {% if pubs_desc.size > 3 %}
+  <p class="cv-more"><a href="{{ base_path }}/publications/">See all publications &rarr;</a></p>
+  {% endif %}
   
 Talks
 ======
